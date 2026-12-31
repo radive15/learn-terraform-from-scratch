@@ -1,0 +1,32 @@
+# Provider binaries and module cache (recreated by `terraform init`)
+.terraform/
+
+# State and lock files (state can hold secrets in plain text)
+*.tfstate
+*.tfstate.*
+
+# Saved plans (can hold secrets too), e.g. `terraform plan -out=dev.tfplan`
+*.tfplan
+
+# Variable values: only terraform.tfvars is committed (non-secret values only)
+*.tfvars
+*.tfvars.json
+!terraform.tfvars
+
+# Local-only overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local CLI config and environment files (can hold credentials)
+.terraformrc
+terraform.rc
+.env
+.env.*
+
+# Do NOT ignore .terraform.lock.hcl: it must be committed
